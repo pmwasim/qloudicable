@@ -1,0 +1,3 @@
+{
+  "install": "if [ \"$(uname -s)\" = \"Linux\" ] && ! dpkg -s libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev >/dev/null 2>&1; then sudo apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev; fi"
+}
